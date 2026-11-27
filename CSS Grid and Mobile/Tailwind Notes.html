@@ -1,0 +1,115 @@
+<!-- 
+    Tailwind
+    JIT ENgine - compiler scans your HTML/JSX/TSX files, extracts class tokens.
+    PostCSS AST - Abstract Syntax Tree, a representation of the CSS code structure. Contains only the exact rules you used.
+
+    Arbitrary Variants
+    -> [&>*] - targets direct children of the element
+    -> [&_tr]: targets all tr elements that are descendants of the element
+    <tr><td><code></code></td></tr> - targets all code elements that are descendants of tr elements that are descendants
+    of the element
+
+    & - parent selector
+    [&>p]:mb-4 Target direct child paragraphs (.parent > p)
+
+    -> sibling state machines - named peers (peer/{name})
+    CSS General Sibling Combinator (~) - selects all elements that are siblings of a specified element and come after it
+    in the DOM tree.
+    Golden DOM Rule - ~ only looks forward a    t subsequent siblings, not backward at previous siblings. It does not select
+    elements that come before the specified element in the DOM tree.
+
+    > Groups - group/{name}
+    CSS descendant combinator (space) - selects all elements that are descendants of a specified element, regardless of
+    their position in the DOM tree.
+    - Dark Mode
+
+->
+ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @custom-variant dark (&:where(.dark, .dark *));
+    </style>
+
+    <script>
+        tailwind.config ={
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'ui-sans-serif', 'system-ui'],
+                        'serif': ['ui-serif', 'Georgia'],
+                        'mono': ['ui-monospace', 'SFMono-Regular'],
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .dark {
+            --tw-bg-opacity: 1;
+            background-color: rgba(15, 23, 42, var(--tw-bg-opacity));
+        }
+    </style>
+</head>
+<body class="bg-slate-100 dark:bg-slate-900 text-slate-800 dark:text-slate-200 h-screen flex flex-col overflow-hidden font-sans transition-colors duration-300 select-none">
+    <!-- Header Bar -->
+    <header class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 h-16 flex items-center px-4">
+        <div class="profile-container h-16 flex items-center justify-between gap-2">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtQ9co0_rybMsdv7BXfHweWJ4nFgSVoAQCTPuNN1GDHAGiP3v7Yv9TK6r7&s=10" alt="Profile Picture" class="w-10 h-10 rounded-full">
+                <div>
+                    <span class="font-bold text-sm text-slate-900 dark:text-white block leading-none">John Doe</span>
+                    <span class="text-[11px] font-mono text-slate-500 dark:text-slate-400">Full-Stack Developer</span>
+                </div>
+        </div>
+    <!-- navbar -->
+    <nav class="hidden md:flex items-center gap-5 text-xs font-semibold text-slate-600 dark:text-slate-400 ml-auto">
+        <a href="#" class="hover:text-slate-900 dark:hover:text-white transition-colors duration-300">Home</a>
+        <a href="#" class="hover:text-slate-900 dark:hover:text-white transition-colors duration-300">About</a>
+        <a href="#" class="hover:text-slate-900 dark:hover:text-white transition-colors duration-300">Services</a>
+        <a href="#" class="hover:text-slate-900 dark:hover:text-white transition-colors duration-300">Contact</a>
+    </nav>
+    <!-- Dark mode toggler -->
+    <button id="theme-toggle" class="ml-auto md:ml-4 p-2 rounded-full bg-slate-900 dark:bg-sky-700 text-white
+    dark:text-slate-900 hover:bg-slate-600 dark:hover:bg-slate-300 transition-colors duration-300">
+        <svg id="theme-toggle-dark-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+        <svg id="theme-toggle-light-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm0 13a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM2 10a1 1 0 011-1h1a1 1 0 110 2H3a1 1 0 01-1-1zm13 0a1 1 0 011-1h1a1 1 0 110 2h-1a1 1 0 01-1-1z"></path></svg>
+        <span id="theme-text">Dark Mode</span>
+    </button>
+    </header>
+
+<script>
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeText = document.getElementById('theme-text');    
+    const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+    const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+
+    function updateThemeIcons() {
+        if (document.documentElement.classList.contains('dark')) {
+            themeToggleDarkIcon.classList.add('hidden');
+            themeToggleLightIcon.classList.remove('hidden');
+            themeText.textContent = 'Light Mode';
+        } else {
+            themeToggleDarkIcon.classList.remove('hidden');
+            themeToggleLightIcon.classList.add('hidden');
+            themeText.textContent = 'Dark Mode';
+        }
+    }
+
+    themeToggleBtn.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+        updateThemeIcons();
+    });
+
+    // Initialize the theme icons
+    updateThemeIcons();
+
+</script>
+</body>
+</html>
+

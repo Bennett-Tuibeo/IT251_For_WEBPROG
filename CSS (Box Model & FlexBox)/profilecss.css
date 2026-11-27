@@ -1,0 +1,113 @@
+/* Context: Using Better Comments by Aaron Bond*/
+/* *Fonts*/
+@import url('https://fonts.googleapis.com/css2?family=Chewy&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+/* *Designs*/
+/* ? Start of Main Background */
+:root {
+  --coral: #F3818B;
+  --pink: #F7ACB3;
+  --sage: #93D1B0;
+  --teal: #01857B;
+  --indigo: #34356B;
+  --mint: #7BF9D9;
+  --cream: #FFFDF8;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html { 
+  scroll-behavior: smooth; 
+}
+
+@keyframes fadeIn {
+  
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+/* ? End of Main Background */
+/* ? Start of Navigation */
+.navigator {
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+}
+
+.Me {
+  font-family: 'Space Grotesk';
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  color: var(--indigo);
+  transition: 1.5s;
+}
+
+.Me:hover {
+  color: var(--teal);
+}
+
+.navigation_links {
+  display: flex;
+  gap: 35px;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.navigation_links a {
+  color: var(--indigo);
+  transition: .50s;
+}
+
+.navigation_links a:hover {
+  color: var(--teal);
+}
+
+.navigation_links .contact_button {
+  background: var(--indigo);
+  color: var(--mint);
+  padding: 13px 22px;
+  border-radius: 40px;
+}
+
+.navigation_links .contact_button:hover {
+  background: var(--teal);
+}
+ /* ? End of Navigation */
+ /* ? Start of Introduction */
+a { 
+  color: inherit; 
+  text-decoration: none; 
+  font-family: 'Space Grotesk';
+}
+body {
+  animation: fadeIn 0.6s ease-in-out;
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--cream);
+  color: var(--indigo);
+}
+/* ? End of intro */
+/* ? Start of Footer */
+footer { 
+  padding: 30px;
+  background-color: var(--indigo); 
+}
+.inside_footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  font-size: 13px;
+  color: var(--mint);
+}
+/* ? End of Footer */

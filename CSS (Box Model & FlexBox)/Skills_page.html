@@ -1,0 +1,461 @@
+<!-- Context: Using Better Comments by Aaron Bond -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>What I Can Do | Bennett Tuibeo</title>
+    <link rel="stylesheet" href="profilecss.css">
+<style>
+/* Start of Main Intro Des */
+.main_introduction {
+  padding: 112px 160px 45px;
+  min-height: 600px;
+}
+/* Trying to add bg
+.main_introduction::before {
+  content: "";
+  position: absolute;
+  inset: 00px;
+  background-image: url("https://raw.githubusercontent.com/Bennett-Tuibeo/temporary-html-assignment/main/f316e3fe33f1f754851712c760ab9d48.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  filter: blur(5px);
+  z-index: -2;
+}
+.main_introduction::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+  z-index: -1;
+} */
+.main_introduction h1 {
+  font-family: 'Chewy';
+  font-size: clamp(58px, 10vw, 120px);
+  line-height: 1.1;
+  max-width: 1000px;
+}
+/* End of Main Intro Des */
+/*  Start of Divider Des */
+.dividing_strip {
+  background: var(--indigo);
+  padding: 22px 0;
+  overflow: hidden;
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.inner_strip {
+  display: flex;
+  justify-content: space-around;
+  gap: 35px;
+}
+.inner_strip a { 
+  color: var(--mint);
+  font-family: "Chewy";
+  font-size: 150%;
+  letter-spacing: 2px;
+  transition: .50s;
+}
+.inner_strip a:hover {
+  color: var(--coral);
+}
+/* End of Divider Des */
+/* Start of Skill Design */
+.working_section {
+  background: #F4F2EF;
+  padding: 120px;
+}
+.section_heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 55px;
+  gap: 30px;
+}
+.section_label { /* ? Small label */
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--teal);
+  margin-bottom: 25px;
+}
+.section_heading h2 {
+  font-family: 'Chewy';
+  font-size: clamp(42px, 7vw, 75px);
+  line-height: 1.1;
+}
+.section_heading p { /* ? Description near heading */
+  color: #77778f; 
+  font-size: 13px;
+  max-width: 230px;
+  line-height: 1.8;
+}
+/* ? End of Skill Design */
+/* ? Start of Skill Grid */
+.skill_grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.skill_cards {
+  padding: 35px;
+  border: 1px solid #e6e3e0;
+  border-radius: 7px;
+  background: var(--cream);
+  transition: .3s;
+}
+.skill_cards:hover {
+  transform: translateY(-7px);
+  border-color: var(--mint);
+  box-shadow: 0 15px 35px #34356b12;
+}
+.skill_number {
+  font-size: 12px;
+  color: var(--teal);
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+.skill_cards h3 { /* ? Skill card title */
+  font-family: 'Space Grotesk';
+  font-size: 27px;
+  margin: 25px 0 12px;
+}
+.skill_cards p { /* ? Skill card desc */
+  color: #77778f; 
+  font-size: 13px;
+  line-height: 1.9;
+}
+.skill_tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 25px;
+}
+.skill_tags span { /* ? eag tag */
+  background: #F7ACB3;
+  color: var(--indigo);
+  padding: 9px 14px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  transition: .3s;
+}
+.skill_tags span:hover {
+  background: var(--mint);
+}
+/* ? same above but creative alt version */
+.creative {
+  background: var(--indigo);
+  color: white;
+}
+.creative h3 {
+  color: var(--mint);
+}
+.creative p {
+  color: #c3c4d6;
+}
+.creative .skill_number {
+  color: var(--coral);
+}
+.creative .skill_tags span:hover{
+  color: var(--indigo);
+}
+/* ? Closing */
+.closing-section {
+  background: var(--indigo);
+  color: white;
+  padding: 105px 160px;
+}
+.closing-section h2 {
+  font-family: 'Chewy';
+  font-size: clamp(50px, 9vw, 95px);
+  line-height: 1.1;
+}
+.closing-section h2 span {
+  color: var(--mint);
+}
+/* ? Annoying Arrow */
+.round-arrow {
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  background: var(--mint);
+  border-radius: 50%;
+  font-size: 25px;
+  text-decoration: none;
+  color: var(--indigo);
+  transition: .3s;
+  position: relative;
+  top: 35px;
+  margin-left: auto;
+  margin-right: 20px;
+}
+.round-arrow:hover { 
+  transform: rotate(360deg);
+}
+/* ? End of Annoying Arrow */
+.closing-section p {
+  color: #c3c4d6;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-top: 25px;
+  max-width: 550px;
+}
+</style>
+</head>
+<body>
+<!--? Start of bg music -->
+ <audio autoplay loop>
+    <source src="Animal Crossing- New Horizons - Theme Song Performance.mp3"  type="audio/mpeg">
+</audio>
+ <!-- ? end of Bg music -->
+
+<!-- ? start of nav bar -->
+<nav class="navigator" id="top">
+  <a class="Me" href="https://www.facebook.com/bennetttuibeo29" target="_blank">Bennett Tuibeo</a>
+  <div class="navigation_links">
+    <a href="Main_Page.html">Home</a>
+    <a href="Skills_page.html">What I can Do</a>
+    <a class= "contact_button" href="Contact_Card.html">Contact Me!</a>
+  </div>
+</nav>
+<!-- ? end of nav bar -->
+<main>
+ <!-- ? Start of Introduction -->
+<section class="main_introduction">
+  <h1>So,<br> What can <span style="color: var(--coral)">I</span> do?<br></h1>
+  <div style="padding-top: 150px;" class="me_fr">
+    <h2>Here is just a basic rundown of my skills, experiences, and capabilities after grinding for many years, things that might be of interest to you!</h2>
+  </div>
+</section>
+ <!-- ? end of Introduction -->
+
+<!-- ? Dividing Strip-->
+<div class="dividing_strip">
+  <div class="inner_strip">
+    <a href="#technical">Technical Skills</a>
+    <a href ="#creative">Creative Skills</a>
+    <a href ="#other">Other Skills</a>
+  </div>
+</div>
+
+<!-- ? Start of Tech Skills -->
+<section class="working_section" id="technical"> <!-- Bg ng Square -->
+  <div> <!-- Main Grid -->
+    <div class="section_heading"> <!-- Header nung Square -->
+       <div> 
+        <div class="section_label">01/ All About Tech</div>
+        <h2>My Technical Skills.</h2>
+      </div> 
+      <p>Some technical knowledge I gained throughout my journey towards Information Technology</p>
+    </div> <!-- End of Header nung Square -->
+    
+    <div class="skill_grid"> <!-- Yung Grid ng Mga Cards -->
+      <article class="skill_cards">  <!-- Cards Itself--> <!-- TODO Copy here -->
+          <span class="skill_number">01 / DEVELOPMENT</span>
+          <h3>Web Development</h3>
+          <p>I am able to build and design websites different web technologies. Learning how to bring ideas to life through functional and visually appealing web pages.</p>
+          <div class="skill_tags"> <!-- Small tags-->
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          </div>  <!-- End Of Small tags-->
+      </article>  <!-- Cards Itself-->  <!-- TODO Till here -->
+
+      <article class="skill_cards">  <!-- Cards Itself--> <!-- TODO Copy here -->
+          <span class="skill_number">02 / PROGRAMMING</span>
+          <h3>Programming</h3>
+          <p>Caused me to have glasses but at least I can understand programming fundamentals, writing code, and developing logical solutions to different problems.</p>
+          <div class="skill_tags"> <!-- Small tags-->
+          <span>Programming</span>
+          <span>Logic</span>
+          <span>Eye Strain</span>
+          </div>  <!-- End Of Small tags-->
+      </article>  <!-- Cards Itself-->  <!-- TODO Till here -->
+
+      <article class="skill_cards">  <!-- Cards Itself--> <!-- TODO Copy here -->
+          <span class="skill_number">03 / DATABASE</span>
+          <h3>Database Management</h3>
+          <p>Freshly gained just last term, ready to make erd tables that makes head turn; sql statements so fresh and clean, yeah you know I'm mean.</p>
+          <div class="skill_tags"> <!-- Small tags-->
+          <span>SQL</span>
+          <span>ERD</span>
+          <span>Database Design</span>
+          </div>  <!-- End Of Small tags-->
+      </article>  <!-- Cards Itself-->  <!-- TODO Till here -->
+
+      <article class="skill_cards">  <!-- Cards Itself--> <!-- TODO Copy here -->
+          <span class="skill_number">04 / COMPUTER SKILLS</span>
+          <h3>Computer Literacy</h3>
+          <p>Comfortable navigating computers, using different software applications, organizing files, and performing everyday computer tasks. I can adapt to unfamiliar programs and learn how to use new tools when needed.</p>
+          <div class="skill_tags"> <!-- Small tags-->
+          <span>Computer Basics</span>
+          <span>Software Applications</span>
+          <span>File Management</span>
+          </div>  <!-- End Of Small tags-->
+      </article>  <!-- Cards Itself-->  <!-- TODO Till here -->
+
+    </div> <!-- End of Yung Grid ng Mga Cards -->
+  </div><!-- End Main Grid -->
+</section> <!-- End of Bg ng Square -->
+<!-- ? End of tech skills -->
+
+
+
+<!-- ? start of creative skills -->
+<section style="background: #EAE8E5" class="working_section" id="creative">
+  <div> <!-- Main Grid -->
+    <div class="section_heading"> <!-- Header nung Square -->
+      <div>
+        <div class="section_label"> <!-- Section Label -->
+          02 / Creative Side
+        </div> <!-- End of Section Label -->
+        <h2>
+          Grapik<br>
+          Design is my Passion.
+        </h2>
+      </div>
+      <p>Outside of technology, I enjoy expressing creativity through handmade crafts, artistic projects, and experimenting with different visual ideas.</p>
+    </div> <!-- End of Header nung Square -->
+
+    <div class="skill_grid"> <!-- Yung Grid ng Mga Cards -->
+
+      <article class="skill_cards creative"> <!-- Cards Itself --> <!-- TODO Copy here -->
+        <span class="skill_number">01 / HANDCRAFT</span>
+        <h3>Crocheting</h3>
+        <p>Turning a simple ball of yarn into something worth keeping! I enjoy making small handmade creations like amigurumis and coasters. It takes patience, creativity, and a questionable amount of counting.</p>
+        <div class="skill_tags"> <!-- Small tags -->
+          <span>Amigurumi</span>
+          <span>Handmade Crafts</span>
+          <span>Pattern Following</span>
+        </div> <!-- End Of Small tags -->
+      </article> <!-- Cards Itself --> <!-- TODO Till here -->
+
+      <article class="skill_cards creative"> <!-- Cards Itself --> <!-- TODO Copy here -->
+        <span class="skill_number">02 / ARTISTIC SUPPORT</span>
+        <h3>Art Assistance</h3>
+        <p>I enjoy helping my girlfriend with her art projects, whether it involves brainstorming ideas, giving suggestions, or helping bring her creative vision together. Sometimes being the second pair of eyes makes all the difference!</p>
+        <div class="skill_tags"> <!-- Small tags -->
+          <span>Idea Sharing</span>
+          <span>Art Feedback</span>
+          <span>Creative Support</span>
+        </div> <!-- End Of Small tags -->
+      </article> <!-- Cards Itself --> <!-- TODO Till here -->
+
+      <article class="skill_cards creative"> <!-- Cards Itself --> <!-- TODO Copy here -->
+        <span class="skill_number">03 / PRECISION</span>
+        <h3>Attention to Detail</h3>
+        <p>I enjoy focusing on the little details that make a creative project come together. Whether it is checking crochet stitches, following art references, or making small adjustments to a design, I believe the little things can make a big difference.</p>
+        <div class="skill_tags"> <!-- Small tags -->
+          <span>Precision</span>
+          <span>Observation</span>
+          <span>Detail Checking</span>
+        </div> <!-- End Of Small tags -->
+      </article> <!-- Cards Itself --> <!-- TODO Till here -->
+
+      <article class="skill_cards creative"> <!-- Cards Itself --> <!-- TODO Copy here -->
+        <span class="skill_number">04 / IMAGINATION</span>
+        <h3>Creative Ideation</h3>
+        <p>I like coming up with ideas and exploring different ways to make things more interesting. Whether it is thinking of a new crochet project, improving an artwork, or experimenting with a design, I enjoy turning random thoughts into creative possibilities.</p>
+        <div class="skill_tags"> <!-- Small tags -->
+          <span>Brainstorming</span>
+          <span>Experimentation</span>
+          <span>Original Ideas</span>
+        </div> <!-- End Of Small tags -->
+      </article> <!-- Cards Itself --> <!-- TODO Till here -->
+
+    </div> <!-- End of Yung Grid ng Mga Cards -->
+  </div> <!-- End Main Grid -->
+</section> <!-- End of Bg ng Square -->
+<!-- ? End of creative sklls -->
+
+
+<!-- ? Start of other Skills -->
+<section class="working_section" id="other"> <!-- Bg ng Square -->
+  <div> <!-- Main Grid -->
+    <div class="section_heading"> <!-- Header nung Square -->
+       <div> 
+        <div class="section_label">03 / Beyond the Screen</div>
+        <h2>Other Skills.</h2>
+      </div> 
+      <p>Some additional abilities and everyday skills that help me work, learn, and interact with others.</p>
+    </div> <!-- End of Header nung Square -->
+    
+    <div class="skill_grid"> <!-- Yung Grid ng Mga Cards -->
+      <article class="skill_cards">  <!-- Cards Itself--> <!-- TODO Copy here -->
+          <span class="skill_number">01 / ORGANIZATION</span>
+          <h3>Time Management</h3>
+          <p>Managing different tasks, deadlines, and responsibilities while trying not to let everything pile up at the last minute. I can prioritize what needs to be done and make time for both productivity and rest.</p>
+          <div class="skill_tags"> <!-- Small tags-->
+          <span>Task Planning</span>
+          <span>Prioritization</span>
+          <span>Deadline Management</span>
+          </div>  <!-- End Of Small tags-->
+      </article>  <!-- Cards Itself-->  <!-- TODO Till here -->
+
+      <article class="skill_cards">  <!-- Cards Itself--> <!-- TODO Copy here -->
+          <span class="skill_number">02 / TEAMWORK</span>
+          <h3>Collaboration</h3>
+          <p>Working with different people, sharing ideas, and contributing to group tasks. I understand that teamwork is not just about dividing the workload but also helping each other get things done.</p>
+          <div class="skill_tags"> <!-- Small tags-->
+          <span>Teamwork</span>
+          <span>Cooperation</span>
+          <span>Group Projects</span>
+          </div>  <!-- End Of Small tags-->
+      </article>  <!-- Cards Itself-->  <!-- TODO Till here -->
+
+      <article class="skill_cards">  <!-- Cards Itself--> <!-- TODO Copy here -->
+          <span class="skill_number">03 / RESEARCH</span>
+          <h3>Research Skills</h3>
+          <p>Finding useful information, exploring different resources, and learning how to distinguish helpful information from unnecessary details. When I don't know something, Google and documentation become my best friends.</p>
+          <div class="skill_tags"> <!-- Small tags-->
+          <span>Information Gathering</span>
+          <span>Research</span>
+          <span>Self-Learning</span>
+          </div>  <!-- End Of Small tags-->
+      </article>  <!-- Cards Itself-->  <!-- TODO Till here -->
+
+      <article class="skill_cards">  <!-- Cards Itself--> <!-- TODO Copy here -->
+          <span class="skill_number">04 / ATTITUDE</span>
+          <h3>Patience & Persistence</h3>
+          <p>Understanding that not everything works on the first try. Whether it is fixing an error, learning something unfamiliar, or completing a difficult task, I try to stay patient and keep going until I figure things out.</p>
+          <div class="skill_tags"> <!-- Small tags-->
+          <span>Determination</span>
+          <span>Patience</span>
+          <span>Growth Mindset</span>
+          </div>  <!-- End Of Small tags-->
+      </article>  <!-- Cards Itself-->  <!-- TODO Till here -->
+
+    </div> <!-- End of Yung Grid ng Mga Cards -->
+      <a href="#top" class="round-arrow">↑</a>
+  </div><!-- End Main Grid -->
+</section> <!-- End of Bg ng Square -->
+<!-- ? End of other skills -->
+
+<!-- ? Start of Ending Section -->
+<section class="closing-section">
+  <div>
+    <div class="section_label" style="color:var(--mint)">
+      WILLING TO LEARN EVERYDAY
+    </div>
+    <h2>There's always<br>more to <span>learn!</span></h2>
+    <p>The beauty of being excited to learn is that you will never find yourself lacking something that you haven't learned</p>
+  </div>
+</section>
+<!-- ? End of Ending Section -->
+
+</main>
+<!-- ? Start Footer -->
+<footer>
+    <div class="inside_footer" id="education_section">
+        <a href="https://www.facebook.com/bennetttuibeo29">Bennett</a>
+        <a href="https://www.instagram.com/minra.studio/">Current Color Scheme: <u>Minra</u></a>
+    </div>
+</footer>
+<!-- ? End of footer -->
+</body>
+</html>

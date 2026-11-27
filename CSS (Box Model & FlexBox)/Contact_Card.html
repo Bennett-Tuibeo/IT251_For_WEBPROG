@@ -1,0 +1,374 @@
+<!-- Context: Using Better Comments by Aaron Bond -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>What I Can Do | Bennett Tuibeo</title>
+    <link rel="stylesheet" href="profilecss.css">
+<style>
+/* ? Start of Main Intro Des */
+.main_introduction {
+  padding: 112px 160px 45px;
+  min-height: 600px;
+}
+
+/* ? Trying to add bg */
+/*
+.main_introduction::before {
+  content: "";
+  position: absolute;
+  inset: 00px;
+  background-image: url("https://raw.githubusercontent.com/Bennett-Tuibeo/temporary-html-assignment/main/f316e3fe33f1f754851712c760ab9d48.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  filter: blur(5px);
+  z-index: -2;
+}
+
+.main_introduction::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+  z-index: -1;
+}
+*/
+.main_introduction h1 {
+  font-family: 'Chewy';
+  font-size: clamp(58px, 10vw, 120px);
+  line-height: 1.1;
+  max-width: 1000px;
+}
+/* ? End of Main Intro Des */
+
+/* ? Start of Divider Des */
+.dividing_strip {
+  background: var(--indigo);
+  padding: 22px 0;
+  overflow: hidden;
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.inner_strip {
+  display: flex;
+  justify-content: space-around;
+  gap: 35px;
+}
+
+.inner_strip a {
+  color: var(--mint);
+  font-family: "Chewy";
+  font-size: 150%;
+  letter-spacing: 2px;
+  transition: .50s;
+}
+
+.inner_strip a:hover {
+  color: var(--coral);
+}
+/* ? End of Divider Des */
+
+.section_label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--teal);
+  margin-bottom: 25px;
+}
+/* ? End of Contact Introduction Des */
+/* ? Start of Contact Section Des */
+.contact_section {
+  padding: 120px;
+  background: #F4F2EF;
+}
+/* ? Arranging the Contact Heading */
+.contact_heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 55px;
+}
+
+.contact_heading h2 {
+  font-family: 'Chewy';
+  font-size: clamp(42px, 7vw, 75px);
+  line-height: 1.1;
+}
+
+.contact_heading p {
+  max-width: 240px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #77778f;
+}
+/* ? End of Contact Section Des */
+
+
+/* ? Start of Contact Grid */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+/* ? End of Contact Grid */
+
+
+/* ? Start of Contact Info Des */
+.contact-info {
+  background: var(--indigo);
+  color: white;
+  padding: 45px;
+  border-radius: 7px;
+}
+
+.contact-info h3 {
+  font-family: 'Space Grotesk';
+  font-size: 30px;
+  margin-bottom: 15px;
+  color: var(--mint);
+}
+
+.contact-info > p {
+  color: #c3c4d6;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 40px;
+}
+
+/* ? Contact Details */
+.contact_deets {
+  padding: 22px 0;
+  border-top: 1px solid #ffffff25;
+}
+
+.contact_deets span {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--coral);
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.contact_deets a,
+.contact_deets p {
+  font-family: 'Space Grotesk';
+  font-size: 16px;
+  color: white;
+  transition: .3s;
+  word-break: break-word;
+}
+
+.contact_deets a:hover {
+  color: var(--mint);
+}
+/* ? End of Contact Info Des */
+/* ? Start of Message Card Des */
+.message {
+  background: var(--cream);
+  border-radius: 7px;
+  padding: 45px;
+  border: 1px solid #e6e3e0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* ? Number above the Message Heading */
+.number {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--teal);
+  margin-bottom: 25px;
+}
+
+/* ? Message Heading */
+.message h3 {
+  font-family: 'Chewy';
+  font-size: clamp(35px, 5vw, 55px);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+/* ? Message Description */
+.message p {
+  font-size: 13px;
+  color: #77778f;
+  line-height: 2;
+  margin-bottom: 30px;
+}
+/* ? End of Message Card Des */
+
+
+/* ? Start of Email Button Des */
+.email {
+  display: inline-block;
+  background: var(--coral);
+  color: var(--indigo);
+  padding: 17px 27px;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 12px;
+  transition: .3s;
+}
+
+.email:hover {
+  background: var(--mint);
+  transform: translateY(-4px);
+}
+/* ? End of Email Button Des */
+
+
+/* ? Start of Goodbye Section Des */
+.extra {
+  padding: 120px 160px;
+  background: var(--cream);
+}
+
+.extra h2 {
+  font-family: 'Chewy';
+  font-size: clamp(45px, 7vw, 75px);
+  line-height: 1.1;
+}
+.extra p {
+  color: #77778f;
+  font-size: 14px;
+  line-height: 2;
+  margin-top: 25px;
+  max-width: 550px;
+}
+/* ? End of Goodbye Section Des */
+/* ? Annoying Arrow */
+.round-arrow {
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  background: var(--mint);
+  border-radius: 50%;
+  font-size: 25px;
+  text-decoration: none;
+  color: var(--indigo);
+  transition: .3s;
+  position: relative;
+  top: 58px;
+  margin-left: auto;
+  margin-right: 20px;
+}
+.round-arrow:hover { 
+  transform: rotate(360deg);
+}
+/* ? End of Annoying Arrow */
+</style>
+</head>
+<body>
+<!-- ? Start of bg music -->
+ <audio autoplay loop>
+    <source src="Animal Crossing- New Horizons - Theme Song Performance.mp3"  type="audio/mpeg">
+</audio>
+ <!-- ? end of Bg music -->
+<!-- ? start of nav bar -->
+<nav class="navigator" id="top">
+  <a class="Me" href="https://www.facebook.com/bennetttuibeo29" target="_blank">Bennett Tuibeo</a>
+  <div class="navigation_links">
+    <a href="Main_Page.html">Home</a>
+    <a href="Skills_page.html">What I can Do</a>
+    <a class= "contact_button" href="Contact_Card.html">Contact Me!</a>
+  </div>
+</nav>
+<!-- ? end of nav bar -->
+ <main>
+ <!-- ? Start of Introduction -->
+<section class="main_introduction">
+  <h1>Let's get
+    <span style="color: var(--coral)"><br>in touch!</span></h1>
+  <div style="padding-top: 150px;" class="me_fr">
+    <h2>Have something to ask, a project to discuss, or simply want to say hello? I'd be happy to hear from you. So let us give life to your ideas and realize them together!</h2>
+  </div>
+</section>
+ <!-- ? end of Introduction -->
+<!-- ? Dividing Strip-->
+<div class="dividing_strip">
+  <div class="inner_strip">
+    <a href="#contact">Contact Information</a>
+    <a href="#goodbye">Always Remember!</a>
+  </div>
+</div>
+
+
+<!-- ? Start Contact Info -->
+<section class="contact_section" id="contact">
+  <div>
+    <div class="contact_heading">
+      <div>
+        <div class="section_label"> 01 / WHERE TO FIND ME
+        </div>
+        <h2>Let's start a<br>conversation<span style="color:var(--coral)">.</span>
+        </h2>
+      </div>
+      <p>Feel free to reach out through any of the contact details below.</p>
+    </div>
+<!-- ? Start Contact Info -->
+    <div class="contact-grid">
+      <article class="contact-info">
+        <h3>Get in touch.</h3>
+        <p>New people always bring about change which is why I'm always open to meeting new people, sharing ideas, and having meaningful conversations. </p>
+        <div class="contact_deets">
+          <span>EMAIL ADDRESS</span>
+          <a href="mailto:bptuibeo@student.apc.edu.ph">
+            bptuibeo@student.apc.edu.ph
+          </a>
+        </div>
+        <div class="contact_deets">
+          <span>LOCATION</span>
+          <p>Philippines</p>
+        </div>
+        <div class="contact_deets">
+          <span>FACEBOOK</span>
+          <a href="https://www.facebook.com/bennetttuibeo29"
+             target="_blank">
+            Bennett Tuibeo
+          </a>
+        </div>
+      </article>
+      <!-- ? message -->
+      <article class="message">
+        <div class="number">
+          02 / DROP ME A MESSAGE
+        </div>
+        <h3>Got something<br>on your <span style="color:var(--coral)">mind?</span>
+        </h3>
+        <p>Even if it's school, gaming, or just a conversation then my inbox is open!</p>
+        <a href="mailto:bptuibeo@student.apc.edu.ph" class="email">
+          SEND ME AN EMAIL
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ? Start of Goodbye -->
+<section class="extra" id="goodbye">
+  <div class="section_label">
+    03 / BEFORE YOU GO
+  </div>
+  <h2>Don't forget <br> to <span style="color:var(--coral)">Smile!</span></h2>
+  <p> Thanks for taking the time to explore my little corner of the internet. Whether you're here for my work, my skills, or just passing by, I appreciate you being here!</p>
+  <a href="#top" class="round-arrow">↑</a>
+</section>
+</main>
+<!-- ? foothurt -->
+<footer>
+    <div class="inside_footer" id="education_section">
+        <a href="https://www.facebook.com/bennetttuibeo29">Bennett</a>
+        <a href="https://www.instagram.com/minra.studio/">Current Color Scheme: <u>Minra</u></a>
+    </div>
+</footer>
+</body>
+</html>
+
